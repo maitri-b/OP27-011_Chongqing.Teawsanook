@@ -39,7 +39,7 @@ var HOTELS=[
 function stars(n){var s="";for(var i=0;i<n;i++)s+="★";return s}
 function stayCard(n){
   var x=HOTELS[n-1];
-  var o={name:"คืนนี้พักที่ "+x.name,tag:"ที่พัก",tagc:"opt",p:[x.city+" · "+x.stars+" ดาว · ห้องละ 2 ท่าน"].concat(x.stay),link:["#/prep","ข้อควรรู้เรื่องห้องพัก"]};
+  var o={name:"คืนนี้พักที่ "+x.name,tag:"ที่พัก",tagc:"opt",p:[x.city+" · "+x.stars+" ดาว · ห้องละ 2 ท่าน"].concat(x.stay)};
   if(x.col)o.pics=[[x.col,x.name]];
   if(x.cols)o.pics=[[x.cols[0],"Four Points by Sheraton Chongqing"],[x.cols[1],"Hyatt Regency Metropolitan Chongqing"]];
   return o;
